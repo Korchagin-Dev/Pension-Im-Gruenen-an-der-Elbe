@@ -10,6 +10,7 @@
 ![Responsive](https://img.shields.io/badge/адаптивность-mobile_%2B_desktop-1572B6?style=for-the-badge)
 
 </div>
+<img width="1498" height="839" alt="Снимок экрана — 2026-12-06 в 18 42 51" src="https://github.com/user-attachments/assets/d6a24014-e201-435b-903b-dc78daa2f5cf" />
 
 ---
 
